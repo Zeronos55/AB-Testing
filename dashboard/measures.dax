@@ -1,0 +1,56 @@
+// Measures for the A/B testing dashboard. Tables and columns: dashboard/SPEC.md.
+// Create each in Power BI: Modeling > New measure, paste one block (name = expression).
+// Put them in group_cells unless noted. "Must show" numbers are in SPEC.md, section Measures.
+
+// ---- Rates from counts (page 1 and 4) ----
+// Rates are rebuilt from counts, never averaged: an average of rates weights a cell of 2,000
+// the same as a cell of 9,600.
+People = SUM ( group_cells[people] )
+
+Buyers = SUM ( group_cells[buyers] )
+
+Purchase rate = DIVIDE ( [Buyers], [People] )                          // format: Percentage, 3 decimals
+
+Visit rate = DIVIDE ( SUM ( group_cells[visitors] ), [People] )        // format: Percentage, 2 decimals
+
+Spend per person = DIVIDE ( SUM ( group_cells[total_spend] ), [People] )   // format: Currency, 2 decimals
+
+Spend per buyer = DIVIDE ( SUM ( group_cells[total_spend] ), [Buyers] )
+
+// The no-email rate under the same customer-type filter, whatever group is on the axis.
+Control purchase rate =
+CALCULATE (
+    [Purchase rate],
+    REMOVEFILTERS ( dim_group ),
+    dim_group[is_control] = TRUE ()
+)
+
+// Point estimate only. The interval and p-value come from the comparisons table, where
+// Python computed and checked them. This measure must match comparisons[diff_points].
+Lift vs control (points) = ( [Purchase rate] - [Control purchase rate] ) * 100   // format: 0.00
+
+Relative lift = DIVIDE ( [Purchase rate], [Control purchase rate] ) - 1          // format: Percentage
+
+// ---- From the comparisons table (error-bar charts) ----
+// SELECTEDVALUE returns blank if the filters leave more than one row, which is a useful alarm:
+// a blank bar means the visual still needs an outcome / customer_type / versus filter.
+Lift (points) = SELECTEDVALUE ( comparisons[diff_points] )
+
+Lift CI low = SELECTEDVALUE ( comparisons[ci_low_points] )
+
+Lift CI high = SELECTEDVALUE ( comparisons[ci_high_points] )
+
+// ---- Balance and distributions (page 2) ----
+Largest balance gap = MAX ( balance[abs_standardized_difference] )      // format: 0.000
+
+Share who spent $0 =
+VAR zero =
+    CALCULATE (
+        SUM ( distributions[people] ),
+        distributions[variable] = "spend_after_email",
+        distributions[bin_label] = "$0"
+    )
+VAR everyone =
+    CALCULATE ( SUM ( distributions[people] ), distributions[variable] = "spend_after_email" )
+RETURN
+    DIVIDE ( zero, everyone )                                           // format: Percentage, 1 decimal

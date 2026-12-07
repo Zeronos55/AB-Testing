@@ -1,0 +1,4 @@
+group,group_label,is_control,group_order
+No E-Mail,No email,True,1
+Mens E-Mail,Men's email,False,2
+Womens E-Mail,Women's email,False,3

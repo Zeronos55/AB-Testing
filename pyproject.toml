@@ -17,3 +17,6 @@ dev = ["pytest>=8", "ruff>=0.5"]
 [tool.ruff]
 line-length = 100
 exclude = ["archive"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

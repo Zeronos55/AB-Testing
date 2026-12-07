@@ -1,0 +1,76 @@
+variable,group,bin_order,bin_label,people
+recency,Mens E-Mail,1,1,2963
+recency,Mens E-Mail,2,2,2543
+recency,Mens E-Mail,3,3,1963
+recency,Mens E-Mail,4,4,1685
+recency,Mens E-Mail,5,5,1468
+recency,Mens E-Mail,6,6,1520
+recency,Mens E-Mail,7,7,1311
+recency,Mens E-Mail,8,8,1173
+recency,Mens E-Mail,9,9,2204
+recency,Mens E-Mail,10,10,2538
+recency,Mens E-Mail,11,11,1164
+recency,Mens E-Mail,12,12,775
+recency,No E-Mail,1,1,2971
+recency,No E-Mail,2,2,2531
+recency,No E-Mail,3,3,1936
+recency,No E-Mail,4,4,1721
+recency,No E-Mail,5,5,1517
+recency,No E-Mail,6,6,1528
+recency,No E-Mail,7,7,1409
+recency,No E-Mail,8,8,1164
+recency,No E-Mail,9,9,2126
+recency,No E-Mail,10,10,2484
+recency,No E-Mail,11,11,1152
+recency,No E-Mail,12,12,767
+recency,Womens E-Mail,1,1,3018
+recency,Womens E-Mail,2,2,2463
+recency,Womens E-Mail,3,3,2005
+recency,Womens E-Mail,4,4,1671
+recency,Womens E-Mail,5,5,1525
+recency,Womens E-Mail,6,6,1557
+recency,Womens E-Mail,7,7,1358
+recency,Womens E-Mail,8,8,1158
+recency,Womens E-Mail,9,9,2111
+recency,Womens E-Mail,10,10,2543
+recency,Womens E-Mail,11,11,1188
+recency,Womens E-Mail,12,12,790
+past_spend,Mens E-Mail,1,$0 - $100,7724
+past_spend,Mens E-Mail,2,$100 - $200,4691
+past_spend,Mens E-Mail,3,$200 - $350,4090
+past_spend,Mens E-Mail,4,$350 - $500,2097
+past_spend,Mens E-Mail,5,$500 - $750,1597
+past_spend,Mens E-Mail,6,"$750 - $1,000",644
+past_spend,Mens E-Mail,7,"$1,000 +",464
+past_spend,No E-Mail,1,$0 - $100,7612
+past_spend,No E-Mail,2,$100 - $200,4836
+past_spend,No E-Mail,3,$200 - $350,4044
+past_spend,No E-Mail,4,$350 - $500,2124
+past_spend,No E-Mail,5,$500 - $750,1652
+past_spend,No E-Mail,6,"$750 - $1,000",622
+past_spend,No E-Mail,7,"$1,000 +",416
+past_spend,Womens E-Mail,1,$0 - $100,7634
+past_spend,Womens E-Mail,2,$100 - $200,4727
+past_spend,Womens E-Mail,3,$200 - $350,4155
+past_spend,Womens E-Mail,4,$350 - $500,2188
+past_spend,Womens E-Mail,5,$500 - $750,1662
+past_spend,Womens E-Mail,6,"$750 - $1,000",593
+past_spend,Womens E-Mail,7,"$1,000 +",428
+spend_after_email,Mens E-Mail,1,$0,21040
+spend_after_email,Mens E-Mail,2,under $50,108
+spend_after_email,Mens E-Mail,3,$50-100,65
+spend_after_email,Mens E-Mail,4,$100-200,48
+spend_after_email,Mens E-Mail,5,$200-300,23
+spend_after_email,Mens E-Mail,6,$300-500,23
+spend_after_email,No E-Mail,1,$0,21184
+spend_after_email,No E-Mail,2,under $50,37
+spend_after_email,No E-Mail,3,$50-100,37
+spend_after_email,No E-Mail,4,$100-200,31
+spend_after_email,No E-Mail,5,$200-300,8
+spend_after_email,No E-Mail,6,$300-500,9
+spend_after_email,Womens E-Mail,1,$0,21198
+spend_after_email,Womens E-Mail,2,under $50,65
+spend_after_email,Womens E-Mail,3,$50-100,32
+spend_after_email,Womens E-Mail,4,$100-200,62
+spend_after_email,Womens E-Mail,5,$200-300,16
+spend_after_email,Womens E-Mail,6,$300-500,14

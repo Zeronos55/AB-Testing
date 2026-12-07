@@ -1,0 +1,10 @@
+group,customer_type,people,visitors,buyers,total_spend,customer_type_order
+Mens E-Mail,Both,2181,687,53,6554.19,3
+Mens E-Mail,Men's-only,9558,1615,110,13172.47,1
+Mens E-Mail,Women's-only,9568,1592,104,10585.03,2
+No E-Mail,Both,2149,388,20,2536.13,3
+No E-Mail,Men's-only,9638,962,53,6702.52,1
+No E-Mail,Women's-only,9519,912,49,4669.68,2
+Womens E-Mail,Both,2118,533,31,2842.41,3
+Womens E-Mail,Men's-only,9622,1067,59,9369.72,1
+Womens E-Mail,Women's-only,9647,1638,99,10825.98,2
